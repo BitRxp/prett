@@ -1,0 +1,1 @@
+Your flight departs from #ZZZ, and your destination is ##ZZZZ.
